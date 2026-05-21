@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="../../Interfata/Interfata.csproj" Id="e0d0f438-a344-442d-a784-738d6fdd68e5" />
+  <Project Path="Magazin/Magazin.csproj" />
+</Solution>
